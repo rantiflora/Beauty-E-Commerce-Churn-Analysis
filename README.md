@@ -74,6 +74,7 @@ sql/        numbered .sql files, in the order they were run
 
 - `analysis`: for each problem, the stakeholder brief, business questions, assumptions, SQL, results, insights, recommendations, and limitations.
 - `sql`: every cleaning step as a numbered file. Each issue follows the same flow: **find** the problem, **clean** it into a new table, **validate** the result.
+- `dashboard`: the Power BI file, a screenshot, and notes on the data model and DAX measures.
 
 ## Data Cleaning Decisions
 
