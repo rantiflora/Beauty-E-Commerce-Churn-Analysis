@@ -65,6 +65,7 @@ Built in Power BI on the cleaned dataset. Key views: repeat rate by acquisition 
 
 ```
 analysis/   7 numbered .md files, one per business problem
+dashboard/  Power BI file, screenshot, and measure notes
 data/
 ├── raw/    original dirty tables (3 CSV)
 └── clean/  final cleaned tables (3 CSV)
