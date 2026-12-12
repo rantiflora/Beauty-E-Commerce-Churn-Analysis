@@ -24,7 +24,15 @@ A synthetic beauty e-commerce dataset with three tables: products (18), transact
 4. **Buying more categories looks powerful, but it is mostly an order-count effect.** At equal order counts, the churn gap between 1 and 2 categories disappears (23.5% vs 24.4% at 2 orders).
 5. **Value is concentrated, and the two problem segments leave for different reasons.** VIP customers are 19% of the base but 49.8% of spend. Promo Hunters (all churned) leave for commercial reasons (97.0%), while Acne & Active Trialists leave because of skin irritation (98.7%). Country does not explain churn (47.1% to 56.6%, no significant difference).
 6. **The late-year drop is real, and it has two causes.** Orders per day fell from 5.6 (September) to 2.5 (October). New customers fell from 78 in August to 14 in September and zero afterward, while cohort quality stayed stable.
-7. **The dataset's "revenue at risk" is overstated.** One more order from all At-Risk and Churned customers is worth $13,760, not the $30,543 in the dataset column. Skin irritation alone accounts for 44.0% of churned value.
+7. **The dataset's "revenue at risk" is overstated.** One more order from all At-Risk and Churned customers is worth $13,760, not the $30,543 in the dataset column. Skin irritation alone accounts for 44.0% of churned value
+
+## Dashboard
+
+![Dashboard Overview](dashboard/dashboard_overview.png)
+
+Built in Power BI on the cleaned dataset. Key views: repeat rate by acquisition channel, churn by first-product strength, new vs repeat orders over time, and value at stake by churn reason. Filter by Country and Skin Concern.
+
+📁 [Download the .pbix file](dashboard/Beauty%20E-commerce%20Churn%20Dashboard.pbix)
 
 ## Top Recommendations
 
@@ -105,3 +113,4 @@ These are the customer values that were actually changed because they would dist
 Days since last order are calculated from the dataset reference date, 2026-11-10.
 
 </details>
+
